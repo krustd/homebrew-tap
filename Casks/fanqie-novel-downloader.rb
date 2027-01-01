@@ -1,9 +1,9 @@
 cask "fanqie-novel-downloader" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2026.12.31-911-r989"
-  sha256 arm:   "f7b33ec0e2ac52d616cffda23672f1628d8e616629e39b58a7ccf8fff268f434",
-         intel: "b4bb070c8ad6782274459669db33c2b2429d840777bf0ea7cf81aa17d5b52ddd"
+  version "2027.1.1-1310-r990"
+  sha256 arm:   "0be32c6c14eac5c51e4e45605e6359d25c784410dedec42dbca74c84741bf2b0",
+         intel: "34339ce8bd85f6bf26eef10444b4c8acf8d37c4f8360a660205d1eb161196fe8"
 
   url "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v#{version}/FanqieNovelDownloader-tauri-darwin-#{arch}.dmg"
   name "Fanqie Novel Downloader"
